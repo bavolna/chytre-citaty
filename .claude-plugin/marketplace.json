@@ -1,0 +1,18 @@
+{
+  "name": "chytre-citaty",
+  "owner": {
+    "name": "Bára"
+  },
+  "metadata": {
+    "description": "Testovací marketplace: jeden skill chytre-citaty pro zkoušku doručení skillu z GitHubu do webové verze claude.ai."
+  },
+  "plugins": [
+    {
+      "name": "chytre-citaty",
+      "description": "Zkušební skill: jeden chytrý citát s autorem a číslem verze, ověřuje doručení nové verze z repa.",
+      "source": "./skills/chytre-citaty",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
