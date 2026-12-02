@@ -32,10 +32,14 @@ připsání vždy správné.
 1. „Zatímco odkládáme, život utíká.“ — Seneca, Listy Luciliovi 1
 2. „Nejlepší způsob, jak se pomstít, je nebýt jako ten, kdo ti ublížil.“ — Marcus Aurelius, Hovory k sobě VI, 6
 3. „Nezkoumaný život nestojí za to, aby byl žit.“ — Sókratés, v Platónově Obraně Sókratově 38a
+4. „Cesta dlouhá tisíc mil začíná prvním krokem.“ — Lao-c’, Tao te ťing 64
 
 ## Historie
 
 Nová verze se přidává vždy nahoru.
+
+- **v1.1** (2. 12. 2026) — přibyl čtvrtý citát (Lao-c’). Zkouška, jestli
+  a za jak dlouho web sám stáhne novou verzi z veřejného repa.
 
 - **v1.0** (2. 12. 2026) — první verze, zkouška marketplace ve webové verzi
   claude.ai.
